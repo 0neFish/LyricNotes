@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>歌词便签</AssemblyName>
+    <RootNamespace>歌词便签</RootNamespace>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
+  </ItemGroup>
+
+  <Target Name="CopyToRoot" AfterTargets="Build">
+    <ItemGroup>
+      <_BuildFiles Include="$(OutDir)*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_BuildFiles)" DestinationFolder="$(SolutionDir)"
+          Condition="'$(SolutionDir)' != '' And '$(SolutionDir)' != '*Undefined*'" />
+  </Target>
+
+</Project>

@@ -1,0 +1,12 @@
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+歌词便签.exe
+歌词便签.dll
+歌词便签.pdb
+歌词便签.deps.json
+歌词便签.runtimeconfig.json
+*.runtimeconfig.json

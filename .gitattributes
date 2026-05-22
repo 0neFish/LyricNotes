@@ -1,0 +1,18 @@
+# Auto-detect text files
+* text=auto
+
+# Source files
+*.cs text diff
+*.xaml text
+*.csproj text
+*.sln text diff
+*.props text
+*.ps1 text
+*.bat text
+*.vbs text
+*.md text
+
+# Binary files
+*.exe binary
+*.dll binary
+*.pdb binary
